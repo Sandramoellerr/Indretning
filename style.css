@@ -1,0 +1,457 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/***h1****/
+
+/***h2****/
+
+/***h3****/
+h3 {
+  color: #f2921d;
+  font-family: "Metrophobic", sans-serif;
+}
+/***p****/
+p {
+  font-family: "Metrophobic", sans-serif;
+}
+
+/***********farver**********/
+
+.color1 {
+  color: #f2921d;
+}
+
+.color2 {
+  color: #ead1b1;
+}
+
+.color3 {
+  color: #5f432c;
+}
+
+.color4 {
+  color: #c27e57;
+}
+
+.color5 {
+  color: #ffffff;
+}
+/************ generelt**********/
+
+main {
+  max-width: 1200px; /******* fortæller hvornår tingene på skærmen skal ændre sig ******/
+  margin-inline: auto; /**** sørger for der er samme afstand til højre og venstre*****/
+  padding: 1.05rem; /**********fortæller afstanden inde i elementet**********/
+  background-color: #f9dbb4;
+}
+body {
+  background-color: #f9dbb4;
+}
+
+/***************** Menu ********************/
+
+header {
+  position: sticky; /************** gør min menu sidder fast oppe i menuen*********/
+  display: flex; /********* gør at jeg kan indele mit indold i kolonner *******/
+  justify-content: space-between; /****** fordeler mit indhold med mellemrum *********/
+  align-items: center; /********** centrere mit indhold **************/
+  padding: 20px; /**********fortæller afstanden inde i elementet**********/
+  box-shadow: 0 10px #5f432c; /******* skyggen på boksen ************/
+}
+.kontakt {
+  display: flex;
+  list-style: none; /********* fjerner punkter i listen ***********/
+  margin: 0; /****** betyder at min menu ikke har nogen bestemt afstand den skal forholde sig til ******/
+  padding: 0; /****** betyder at min menu ikke har nogen bestemt afstand den skal forholde sig til ******/
+  text-decoration: none;
+  display: inline-block; /* sørger for de ligger på den samme linje */
+  font-family: "Viaoda Libre", serif;
+  font-size: 20px; /**** str på skrift ******/
+  font-weight: bold; /********* tykkelse på skrift*****/
+  background-color: #c27e57; /* baggrundsfarve */
+  color: #5f432c; /* tekstfarve */
+  border: 8px solid #c27e57; /* kanten om billedet*/
+  border-radius: 6px; /* skarpe hjørner, brug fx 8px for runde */
+  cursor: pointer; /* viser hånd-ikon ved hover */
+  transition: 1s; /*  overgang ved hover */
+  text-align: center; /* hvor min menu skal stå */
+}
+
+.menu {
+  display: flex;
+  list-style: none; /********* fjerner punkter i listen ***********/
+  margin: 0; /****** betyder at min menu ikke har nogen bestemt afstand den skal forholde sig til ******/
+  padding: 0; /****** betyder at min menu ikke har nogen bestemt afstand den skal forholde sig til ******/
+  text-decoration: none;
+}
+
+.cta {
+  order: 1;
+}
+.menu li {
+  margin-right: 20px; /******** afstanden til højre af min element********/
+}
+.menu li:last-child {
+  margin-right: 0;
+}
+.menu a {
+  display: inline-block; /* sørger for de ligger på den samme linje */
+  font-family: "Viaoda Libre", serif;
+  font-size: 20px; /**** str på skrift ******/
+  font-weight: bold; /********* tykkelse på skrift*****/
+  background-color: #f9dbb4; /* baggrundsfarve */
+  color: #5f432c; /* tekstfarve */
+  border: 2px solid #5f432c; /* kanten om billedet*/
+  border-radius: 3px; /* skarpe hjørner, brug fx 8px for runde */
+  cursor: pointer; /* viser hånd-ikon ved hover */
+  transition: 1s; /*  overgang ved hover */
+  text-align: center; /* hvor min menu skal stå */
+  padding: 10px 20px;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  /*** betyder knapperne ndre sig når jeg trykker på dem***/
+  background-color: #f9dbb4; /* ændre baggrunden når jeg klikker på knappen */
+  color: #5f432c; /* farven den skifte til når jeg laver min hover */
+  box-shadow: 3px 3px 10px #5f432c; /* skyggen rund om min hover */
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #e8c79e;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: #ff0000;
+}
+
+/***** BURGER MENU*****/
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #f9dbb4;
+  box-shadow: 0 5px 5px #5f432c; /***Linjen der adskiller headerog body**/
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #5f432c;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: #5f432c;
+}
+
+.burger {
+  width: 30px;
+  height: 60px;
+  cursor: pointer;
+}
+/****Burger logoet***/
+.burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #5f432c;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+}
+.burger {
+  display: none;
+}
+@media screen and (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+  .cta {
+    order: unset;
+  }
+  .burger {
+    display: block;
+    background-color: transparent;
+    border: 0;
+  }
+  .burger.active .line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+    transition: 0.2s linear;
+  }
+
+  .burger.active .line:nth-child(2) {
+    opacity: 0;
+    transition: 0.15s linear;
+  }
+
+  .burger.active .line:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+    transition: 0.2s linear;
+  }
+
+  nav.active .menu {
+    display: block;
+    background-color: #ffffff;
+    position: absolute;
+    top: 94px;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 10px 10px #5f432c;
+    z-index: 1;
+  }
+
+  nav.active .menu li {
+    margin: 10px 20px;
+  }
+
+  nav.active .menu a {
+    font-size: 24px;
+  }
+}
+
+/*******FORSIDE***********/
+
+.video {
+  width: 100%;
+  pointer-events: none;
+}
+.logo img {
+  width: 100%;
+  height: 100px;
+}
+
+.beskrivelseforside {
+  border: 1px solid #5f432c; /* kanten om billedet*/
+  border-radius: 3px; /* skarpe hjørner, brug fx 8px for runde */
+  color: #5f432c;
+  background-color: #ffffff;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+  padding: 3rem;
+  text-align: center;
+}
+
+.beskrivelseforsidee {
+  border: 1px solid #c27e57; /* kanten om billedet*/
+  border-radius: 3px; /* skarpe hjørner, brug fx 8px for runde */
+  color: #ffffff;
+  background-color: #c27e57;
+  margin-top: 2rem;
+  padding: 3rem;
+  text-align: center;
+  font-size: large;
+  a {
+    font-family: "Metrophobic", sans-serif;
+    color: #ffffff;
+    text-decoration: none;
+  }
+}
+.billedeforside {
+  border: 2rem #5f432c;
+}
+
+.insp {
+  border-radius: 3px; /* skarpe hjørner, brug fx 8px for runde */
+  font-size: x-large;
+  color: #5f432c;
+  background-color: #f9dbb4;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding: 3rem;
+  text-align: center;
+}
+/*******OM OS******/
+.overskrift {
+  text-align: center;
+}
+.designer {
+  border: 3px solid #5f432c; /* kanten om billedet*/
+  border-radius: 3px; /* skarpe hjørner, brug fx 8px for runde */
+  color: #5f432c;
+  background-color: #ffffff;
+  margin-top: 2rem;
+}
+.arkitekt {
+  border: 3px solid #5f432c; /* kanten om billedet*/
+  border-radius: 3px; /* skarpe hjørner, brug fx 8px for runde */
+  color: #5f432c;
+  background-color: #ffffff;
+  margin-top: 2rem;
+}
+.snedeker {
+  border: 3px solid #5f432c; /* kanten om billedet*/
+  border-radius: 3px; /* skarpe hjørner, brug fx 8px for runde */
+  color: #5f432c;
+  background-color: #ffffff;
+  margin-top: 1.5rem;
+}
+
+.tekst {
+  color: #5f432c;
+  background-color: #ffffff;
+  margin-left: 5px;
+  margin-right: 5px;
+  margin-bottom: 2rem;
+  padding: 2rem;
+  line-height: 3rem;
+  letter-spacing: 2px;
+}
+.billede {
+  width: 400px;
+  height: 200px;
+  padding: 1rem;
+  display: block;
+  margin: auto;
+}
+
+/******PROCES*********/
+
+.procesp {
+  margin-top: 5px;
+  margin-bottom: 3rem;
+  border-bottom: 2px solid #5f432c;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 2rem;
+}
+.tal {
+  margin-top: 10px;
+  margin-bottom: 1rem;
+}
+
+/***inspiration*****/
+
+.værelses {
+  border: 1px solid #5f432c; /* kanten om billedet*/
+  border-radius: 4px; /* skarpe hjørner, brug fx 8px for runde */
+  color: #5f432c;
+  background-color: #f9dbb4;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  padding: 1rem;
+  text-align: center;
+}
+
+.beskrivelse {
+  border: 1px solid #5f432c; /* kanten om billedet*/
+  background-color: #f9dbb4;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  padding: 1rem;
+  text-align: center;
+}
+
+.krav {
+  border: 1px solid #5f432c; /* kanten om billedet*/
+  border-radius: 1px; /* skarpe hjørner, brug fx 8px for runde */
+  color: #5f432c;
+  background-color: #f9dbb4;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  padding: 1rem;
+  text-align: center;
+  margin-top: 0.5rem;
+  border-bottom: 2px solid #5f432c;
+}
+.kravbilleder {
+  width: 100%;
+  height: auto;
+}
+
+/*******GALLERI MOBILE*********/
+
+.anmendelse {
+  border: 4px solid #c27e57; /* kanten om billedet*/
+  border-radius: 3px; /* skarpe hjørner, brug fx 8px for runde */
+  color: #5f432c;
+  background-color: #ffffff;
+  margin-bottom: 2rem;
+  padding: 3rem;
+  text-align: center;
+}
+.anmendelsee {
+  border: 4px solid #c27e57; /* kanten om billedet*/
+  border-radius: 3px; /* skarpe hjørner, brug fx 8px for runde */
+  color: #5f432c;
+  background-color: #ffffff;
+  margin-bottom: 2rem;
+  padding: 3rem;
+  text-align: center;
+}
+
+/***Footer****/
+
+.footer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 kolonner */
+  gap: 20px;
+  padding: 10px;
+}
+
+.footer-box {
+  padding: 10px;
+}
+
+.socials img {
+  width: 3.5rem;
+  margin-right: 20px;
+  align-items: center;
+}
+
+.footer-box h3 {
+  border: 1px solid #8b6f4e;
+  padding: 2px;
+  text-align: center;
+  font-size: small;
+}
+
+.footer-box p {
+  padding: 2px;
+  margin-top: 1rem;
+  text-align: center;
+  font-size: small;
+}
